@@ -140,11 +140,12 @@ function ContactLinks() {
   return (
     <div className="text-center">
       <p className="mx-auto max-w-[30ch] font-serif text-[clamp(1.375rem,3.4vw,1.75rem)] italic leading-[1.4] text-fg-soft [text-wrap:balance]">
-        Reach me by email, or read through my code on GitHub.
+        Reach me by email or on LinkedIn, or read through my code on GitHub.
       </p>
       <div className="mt-11 flex flex-col gap-3">
         <LinkRow variant="solid" href={`mailto:${personal.email}`} label="Email" detail={personal.email} />
         <LinkRow href={personal.github} newTab label="GitHub" detail={personal.githubHandle} />
+        <LinkRow href={personal.linkedin} newTab label="LinkedIn" detail="Johnny Dao" />
       </div>
     </div>
   );

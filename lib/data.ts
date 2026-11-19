@@ -8,6 +8,7 @@ export const personal = {
   email: "JohnnyMDao@gmail.com",
   github: "https://github.com/daojohnny39",
   githubHandle: "daojohnny39",
+  linkedin: "https://www.linkedin.com/in/johnny-dao-35162a276/",
   resume: "/resume.pdf",
   graduation: "December 2027",
 };
@@ -19,7 +20,7 @@ export const sections = [
   { slug: "education", title: "Education", summary: "UMKC, JCCC, and coursework" },
   { slug: "skills", title: "Skills", summary: "Languages and tools" },
   { slug: "leadership", title: "Leadership", summary: "Roonited Esports" },
-  { slug: "contact", title: "Contact", summary: "Email and GitHub" },
+  { slug: "contact", title: "Contact", summary: "Email, GitHub, and LinkedIn" },
 ] as const;
 
 export type SectionSlug = (typeof sections)[number]["slug"];
