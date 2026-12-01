@@ -195,6 +195,14 @@ const RAW: { filename: string; categories: Category[]; source?: "local" }[] = [
   { filename: "Cyberpunk2077 2026-10-24 19-31-43_021-compressed.jpg", categories: ["portrait"] },
   { filename: "Cyberpunk2077 2026-10-25 00-12-38_844-compressed.jpg", categories: ["portrait"] },
   { filename: "Cyberpunk2077 2026-10-25 01-31-34_448-compressed.jpg", categories: ["portrait"] },
+  { filename: "Cyberpunk2077 2026-11-23 13-00-47_255-compressed.jpg", categories: ["portrait"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-25 15-47-36_301 21x9-compressed.jpg", categories: ["portrait"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-25 17-31-10_994-compressed.jpg", categories: ["artsy"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-27 16-06-07_655 21x9-compressed.jpg", categories: ["environment"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-27 16-21-59_256 21x9-compressed.jpg", categories: ["environment"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-28 15-16-43_887-compressed.jpg", categories: ["environment"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-28 15-34-51_229-compressed.jpg", categories: ["environment"], source: "local" },
+  { filename: "Cyberpunk2077 2026-11-29 14-33-55_249-compressed.jpg", categories: ["portrait"], source: "local" },
 ];
 
 export function parsePhotos(): Photo[] {
