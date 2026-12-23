@@ -167,7 +167,6 @@ const RAW: { filename: string; categories: Category[]; source?: "local" }[] = [
   { filename: "Cyberpunk2077 2026-05-22 11-38-08_638.png",   categories: ["portrait"]     },
   { filename: "Cyberpunk2077 2026-05-23 10-39-59_382.png",   categories: ["portrait", "artsy"] },
   { filename: "Cyberpunk2077 2026-06-07 16-55-52_012-compressed.jpg", categories: ["portrait"] },
-  { filename: "Cyberpunk2077 2026-06-10 11-55-05_035-compressed.jpg", categories: ["portrait"] },
   { filename: "Cyberpunk2077 2026-06-10 17-17-03_750-compressed.jpg", categories: ["portrait"] },
   { filename: "Cyberpunk2077 2026-06-10 17-59-02_242-compressed.jpg", categories: ["portrait"] },
   { filename: "Cyberpunk2077 2026-06-30 16-24-03_359-compressed.jpg", categories: ["environment"] },
